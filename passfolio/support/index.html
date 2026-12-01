@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Passfolio Support — Jemo Limited</title>
-<meta name="description" content="Help with Passfolio, the two-factor authenticator for iPhone, iPad and Apple Watch.">
+<meta name="description" content="Help with Passfolio, the two-factor authenticator for iPhone, iPad, Mac and Apple Watch.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A0B0D" media="(prefers-color-scheme: dark)">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Jemo Limited">
 <meta property="og:title" content="Passfolio Support">
-<meta property="og:description" content="Help with Passfolio, the two-factor authenticator for iPhone, iPad and Apple Watch.">
+<meta property="og:description" content="Help with Passfolio, the two-factor authenticator for iPhone, iPad, Mac and Apple Watch.">
 <meta property="og:image" content="https://jemo.com.hk/assets/icon-512.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -37,12 +37,12 @@
   <div class="wrap wrap-narrow">
     <span class="eyebrow"><a href="/passfolio/">Passfolio</a></span>
     <h1>Support</h1>
-    <p class="lead">Answers to common questions, and a direct line to us when you need one.</p>
+    <p class="lead">Answers to common questions, and how to contact us.</p>
   </div>
 </section>
 <div class="wrap wrap-narrow doc">
 <div class="contact-card">
-  <p><strong>Email us</strong>Tell us your device, its iOS version and the Passfolio version (shown at the bottom of Passfolio’s Settings).</p>
+  <p><strong>Email us</strong>Tell us your device, its operating system version and the Passfolio version (shown at the bottom of Passfolio’s Settings).</p>
   <a class="btn btn-primary" href="mailto:hello@jemo.com.hk?subject=Passfolio%20Support">hello@jemo.com.hk</a>
 </div>
 <p class="callout">Never send us secret keys, QR codes, screenshots of codes, backup files or recovery codes. We will never ask for them.</p>
@@ -50,7 +50,7 @@
 <h2 id="safe">Keeping your accounts safe</h2>
 <div class="faq">
 <details open>
-<summary>Can you recover my codes if I lose my phone?</summary>
+<summary>Can you recover my codes if I lose my device?</summary>
 <div class="answer">
 <p>No. Passfolio has no accounts or servers, so we never have a copy of your codes. To be able to get them back, do at least one of these:</p>
 <ul>
@@ -74,12 +74,12 @@
 </details>
 </div>
 
-<h2 id="new-device">Moving to a new iPhone or iPad</h2>
+<h2 id="new-device">Moving to a new iPhone, iPad or Mac</h2>
 <ul>
   <li><strong>With iCloud Sync on:</strong> sign in with the same Apple Account, make sure iCloud Keychain is on, install Passfolio and turn on iCloud Sync. Your accounts arrive from iCloud.</li>
   <li><strong>With iCloud Sync off:</strong> export an encrypted backup on the old device, move the file to the new one (AirDrop or Files), then use <em>Settings ▸ Backup &amp; Import ▸ Import from File…</em></li>
 </ul>
-<p class="callout">With iCloud Sync off, secret keys stay on the device they were added on, and restoring an iPhone or iPad backup onto a new device does not bring them along. Make a Passfolio backup before you switch.</p>
+<p class="callout">With iCloud Sync off, secret keys stay on the device they were added on, and restoring an iPhone or iPad backup onto a new device does not bring them along. Do not rely on a Mac migration to transfer them either. Make a Passfolio backup before you switch.</p>
 
 <h2 id="import">Moving from another authenticator</h2>
 <p>Passfolio can import from Google Authenticator, Authy, 2FAS, Aegis, Raivo, OTP Auth, Ente Auth, Proton Authenticator and plain <code>otpauth://</code> links. Use <em>Settings ▸ Backup &amp; Import ▸ Import from File…</em>, or open the export file in Passfolio from Files, Mail or AirDrop. For Google Authenticator, choose Transfer accounts ▸ Export accounts there, then scan the QR codes it shows with Passfolio’s Add button. When the import finishes, Passfolio lists anything it skipped and why.</p>
@@ -87,16 +87,19 @@
 
 <h2 id="codes">Codes are not accepted</h2>
 <ul>
-  <li>Check that your device’s date and time are set automatically (iOS Settings ▸ General ▸ Date &amp; Time). Time-based codes depend on an accurate clock.</li>
+  <li>Check that your device’s date and time are set automatically (on iPhone and iPad, Settings ▸ General ▸ Date &amp; Time; on Mac, System Settings ▸ General ▸ Date &amp; Time). Time-based codes depend on an accurate clock.</li>
   <li>Make sure you are using the code for the right account — several accounts on the same service look alike.</li>
   <li>If one account never works, remove two-factor authentication from that service using its recovery codes, then set it up again.</li>
 </ul>
+
+<h2 id="mac">Passfolio on Mac</h2>
+<p>On Mac, Passfolio is the iPad app, and it runs on Macs with Apple silicon. App lock uses Touch ID or your Mac password instead of Face ID.</p>
 
 <h2 id="privacy">Privacy</h2>
 <p>Passfolio does not collect your data. Read the <a href="/passfolio/privacy/">Privacy Policy</a>.</p>
 
 <h2 id="security">Reporting a security issue</h2>
-<p>Please email <a href="mailto:hello@jemo.com.hk?subject=Passfolio%20Security">hello@jemo.com.hk</a> with “Security” in the subject. Describe the issue and how to reproduce it, without including anyone’s real secrets.</p>
+<p>Email <a href="mailto:hello@jemo.com.hk?subject=Passfolio%20Security">hello@jemo.com.hk</a> with “Security” in the subject. Describe the issue and how to reproduce it, without including anyone’s real secrets.</p>
 </div>
 </main>
 <footer class="site-footer">
