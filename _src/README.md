@@ -1,0 +1,32 @@
+# Site source
+
+The HTML pages in this repository are generated. Edit the files here, then rebuild. Don't edit the generated pages directly: the next build overwrites them.
+
+| File | What it holds |
+|---|---|
+| `build.py` | Shared `<head>`, header, footer, navigation, the Passfolio bar, the "On this page" list, and the `PAGES` list (output path, body file, title, description) |
+| `pages/*.html` | The body of each page |
+| `check.js` | Layout check (Playwright) |
+| `../assets/site.css` | The shared stylesheet. It isn't generated; edit it in place. |
+
+## Rebuild
+
+```sh
+python3 _src/build.py
+```
+
+This writes every page into the repository root: `index.html`, `apps/`, `passfolio/…`, `privacy/`, `terms/` and `404.html`. To add a page, write its body in `pages/`, add an entry to `PAGES`, and add its URL to `../sitemap.xml`.
+
+## Check
+
+```sh
+python3 -m http.server 8765 &        # from the repository root
+node _src/check.js /tmp/shots        # prints "no errors" when every page passes
+```
+
+`check.js` needs Node and Playwright with Chromium. It checks every page at 390 px and 1280 px, in light and dark mode, for horizontal overflow, failed requests and console errors. If you pass a directory, it also saves full-page screenshots there.
+
+## Rules for the site
+- No JavaScript and no third-party requests.
+- Keep the Passfolio URLs unchanged: `/passfolio/privacy/` and `/passfolio/support/` are used in App Store Connect.
+- Keep the copy restrained and factual.
