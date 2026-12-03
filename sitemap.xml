@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jemo.com.hk/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://jemo.com.hk/passfolio/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://jemo.com.hk/passfolio/support/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://jemo.com.hk/passfolio/privacy/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://jemo.com.hk/passfolio/acknowledgements/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://jemo.com.hk/privacy/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://jemo.com.hk/terms/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://jemo.com.hk/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://jemo.com.hk/apps/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://jemo.com.hk/passfolio/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://jemo.com.hk/passfolio/support/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://jemo.com.hk/passfolio/privacy/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://jemo.com.hk/passfolio/acknowledgements/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://jemo.com.hk/privacy/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://jemo.com.hk/terms/</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>

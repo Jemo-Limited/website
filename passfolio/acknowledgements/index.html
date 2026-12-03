@@ -26,21 +26,40 @@
   <div class="wrap">
     <a class="brand" href="/" aria-label="Jemo Limited home"><img src="/favicon.svg" alt="" width="28" height="28"><span>Jemo Limited</span></a>
     <nav class="site-nav" aria-label="Main">
-      <a href="/passfolio/">Passfolio</a>
-      <a href="/passfolio/support/">Support</a>
+      <a href="/apps/" aria-current="true">Apps</a>
+      <a href="/#about">About</a>
       <a href="/#contact">Contact</a>
     </nav>
   </div>
 </header>
+<div class="local-bar">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/apps/">Apps</a></li>
+        <li><a href="/passfolio/">Passfolio</a></li>
+      </ol>
+    </nav>
+    <nav class="local-nav" aria-label="Passfolio">
+      <a href="/passfolio/">Overview</a>
+      <a href="/passfolio/support/">Support</a>
+      <a href="/passfolio/privacy/">Privacy</a>
+    </nav>
+  </div>
+</div>
 <main id="main">
 <section class="doc-head">
-  <div class="wrap wrap-narrow">
-    <span class="eyebrow"><a href="/passfolio/">Passfolio</a></span>
+  <div class="wrap">
+    <p class="eyebrow"><a href="/passfolio/">Passfolio</a></p>
     <h1>Acknowledgements</h1>
     <p class="lead">Passfolio is built with the help of open-source software. We are grateful to its authors.</p>
   </div>
 </section>
-<div class="wrap wrap-narrow doc">
+<div class="wrap doc-grid">
+<aside class="doc-aside">
+
+</aside>
+<div class="doc">
 <h2 id="cds">Coinbase Design System</h2>
 <p>Passfolio’s interface uses components and design tokens from the Coinbase Design System, © Coinbase, Inc., licensed under the Apache License, Version 2.0. Passfolio is not affiliated with or endorsed by Coinbase.</p>
 <p>Source: <a href="https://github.com/coinbase/cds">github.com/coinbase/cds</a></p>
@@ -57,32 +76,39 @@ See the License for the specific language governing permissions and
 limitations under the License.</pre>
 <p>The full licence text is available at <a href="https://www.apache.org/licenses/LICENSE-2.0">apache.org/licenses/LICENSE-2.0</a>.</p>
 </div>
+</div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="cols">
       <div class="about">
-        <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28">Jemo Limited</a>
+        <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28"><span>Jemo Limited</span></a>
         <p>An independent development lab in Hong Kong, building native apps for Apple platforms.</p>
       </div>
-      <div>
-        <h2>Passfolio</h2>
+      <nav aria-labelledby="foot-apps">
+        <h2 id="foot-apps">Apps</h2>
         <ul>
-          <li><a href="/passfolio/">Overview</a></li>
+          <li><a href="/apps/">All apps</a></li>
+          <li><a href="/passfolio/">Passfolio</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="foot-passfolio">
+        <h2 id="foot-passfolio">Passfolio</h2>
+        <ul>
           <li><a href="/passfolio/support/">Support</a></li>
           <li><a href="/passfolio/privacy/">Privacy Policy</a></li>
           <li><a href="/passfolio/acknowledgements/">Acknowledgements</a></li>
         </ul>
-      </div>
-      <div>
-        <h2>Company</h2>
+      </nav>
+      <nav aria-labelledby="foot-company">
+        <h2 id="foot-company">Company</h2>
         <ul>
           <li><a href="/#about">About</a></li>
           <li><a href="/#contact">Contact</a></li>
           <li><a href="/privacy/">Website Privacy</a></li>
           <li><a href="/terms/">Website Terms</a></li>
         </ul>
-      </div>
+      </nav>
     </div>
     <div class="legal">
       <span>© 2026 Jemo Limited. All rights reserved.</span>

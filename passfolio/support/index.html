@@ -26,21 +26,51 @@
   <div class="wrap">
     <a class="brand" href="/" aria-label="Jemo Limited home"><img src="/favicon.svg" alt="" width="28" height="28"><span>Jemo Limited</span></a>
     <nav class="site-nav" aria-label="Main">
-      <a href="/passfolio/">Passfolio</a>
-      <a href="/passfolio/support/" aria-current="page">Support</a>
+      <a href="/apps/" aria-current="true">Apps</a>
+      <a href="/#about">About</a>
       <a href="/#contact">Contact</a>
     </nav>
   </div>
 </header>
+<div class="local-bar">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/apps/">Apps</a></li>
+        <li><a href="/passfolio/">Passfolio</a></li>
+      </ol>
+    </nav>
+    <nav class="local-nav" aria-label="Passfolio">
+      <a href="/passfolio/">Overview</a>
+      <a href="/passfolio/support/" aria-current="page">Support</a>
+      <a href="/passfolio/privacy/">Privacy</a>
+    </nav>
+  </div>
+</div>
 <main id="main">
 <section class="doc-head">
-  <div class="wrap wrap-narrow">
-    <span class="eyebrow"><a href="/passfolio/">Passfolio</a></span>
+  <div class="wrap">
+    <p class="eyebrow"><a href="/passfolio/">Passfolio</a></p>
     <h1>Support</h1>
     <p class="lead">Answers to common questions, and how to contact us.</p>
   </div>
 </section>
-<div class="wrap wrap-narrow doc">
+<div class="wrap doc-grid">
+<aside class="doc-aside">
+<nav class="toc" aria-labelledby="toc-heading">
+  <h2 id="toc-heading">On this page</h2>
+  <ol>
+    <li><a href="#safe">Keeping your accounts safe</a></li>
+    <li><a href="#new-device">Moving to a new iPhone, iPad or Mac</a></li>
+    <li><a href="#import">Moving from another authenticator</a></li>
+    <li><a href="#codes">Codes are not accepted</a></li>
+    <li><a href="#mac">Passfolio on Mac</a></li>
+    <li><a href="#privacy">Privacy</a></li>
+    <li><a href="#security">Reporting a security issue</a></li>
+  </ol>
+</nav>
+</aside>
+<div class="doc">
 <div class="contact-card">
   <p><strong>Email us</strong>Tell us your device, its operating system version and the Passfolio version (shown at the bottom of Passfolio’s Settings).</p>
   <a class="btn btn-primary" href="mailto:hello@jemo.com.hk?subject=Passfolio%20Support">hello@jemo.com.hk</a>
@@ -101,32 +131,39 @@
 <h2 id="security">Reporting a security issue</h2>
 <p>Email <a href="mailto:hello@jemo.com.hk?subject=Passfolio%20Security">hello@jemo.com.hk</a> with “Security” in the subject. Describe the issue and how to reproduce it, without including anyone’s real secrets.</p>
 </div>
+</div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="cols">
       <div class="about">
-        <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28">Jemo Limited</a>
+        <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28"><span>Jemo Limited</span></a>
         <p>An independent development lab in Hong Kong, building native apps for Apple platforms.</p>
       </div>
-      <div>
-        <h2>Passfolio</h2>
+      <nav aria-labelledby="foot-apps">
+        <h2 id="foot-apps">Apps</h2>
         <ul>
-          <li><a href="/passfolio/">Overview</a></li>
+          <li><a href="/apps/">All apps</a></li>
+          <li><a href="/passfolio/">Passfolio</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="foot-passfolio">
+        <h2 id="foot-passfolio">Passfolio</h2>
+        <ul>
           <li><a href="/passfolio/support/">Support</a></li>
           <li><a href="/passfolio/privacy/">Privacy Policy</a></li>
           <li><a href="/passfolio/acknowledgements/">Acknowledgements</a></li>
         </ul>
-      </div>
-      <div>
-        <h2>Company</h2>
+      </nav>
+      <nav aria-labelledby="foot-company">
+        <h2 id="foot-company">Company</h2>
         <ul>
           <li><a href="/#about">About</a></li>
           <li><a href="/#contact">Contact</a></li>
           <li><a href="/privacy/">Website Privacy</a></li>
           <li><a href="/terms/">Website Terms</a></li>
         </ul>
-      </div>
+      </nav>
     </div>
     <div class="legal">
       <span>© 2026 Jemo Limited. All rights reserved.</span>

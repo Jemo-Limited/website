@@ -26,22 +26,57 @@
   <div class="wrap">
     <a class="brand" href="/" aria-label="Jemo Limited home"><img src="/favicon.svg" alt="" width="28" height="28"><span>Jemo Limited</span></a>
     <nav class="site-nav" aria-label="Main">
-      <a href="/passfolio/">Passfolio</a>
-      <a href="/passfolio/support/">Support</a>
+      <a href="/apps/" aria-current="true">Apps</a>
+      <a href="/#about">About</a>
       <a href="/#contact">Contact</a>
     </nav>
   </div>
 </header>
+<div class="local-bar">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/apps/">Apps</a></li>
+        <li><a href="/passfolio/">Passfolio</a></li>
+      </ol>
+    </nav>
+    <nav class="local-nav" aria-label="Passfolio">
+      <a href="/passfolio/">Overview</a>
+      <a href="/passfolio/support/">Support</a>
+      <a href="/passfolio/privacy/" aria-current="page">Privacy</a>
+    </nav>
+  </div>
+</div>
 <main id="main">
 <section class="doc-head">
-  <div class="wrap wrap-narrow">
-    <span class="eyebrow"><a href="/passfolio/">Passfolio</a></span>
+  <div class="wrap">
+    <p class="eyebrow"><a href="/passfolio/">Passfolio</a></p>
     <h1>Privacy Policy</h1>
     <p class="meta">Last updated: December 1, 2026</p>
     <p class="lead">This policy applies to Passfolio for iPhone and iPad, its widgets, and the Passfolio app for Apple Watch (together, “Passfolio” or “the app”), published by Jemo Limited. It also applies when Passfolio is used on a Mac: on Mac, the iPad app runs on Macs with Apple silicon.</p>
   </div>
 </section>
-<div class="wrap wrap-narrow doc">
+<div class="wrap doc-grid">
+<aside class="doc-aside">
+<nav class="toc toc-long" aria-labelledby="toc-heading">
+  <h2 id="toc-heading">On this page</h2>
+  <ol>
+    <li><a href="#who">Who we are</a></li>
+    <li><a href="#collect">What we collect</a></li>
+    <li><a href="#device">What Passfolio stores on your device</a></li>
+    <li><a href="#icons">Website icons</a></li>
+    <li><a href="#optional">Optional features that move your data</a></li>
+    <li><a href="#apple">What Apple may share with us</a></li>
+    <li><a href="#contact-us">When you contact us</a></li>
+    <li><a href="#children">Children</a></li>
+    <li><a href="#rights">Your rights</a></li>
+    <li><a href="#security">Security</a></li>
+    <li><a href="#changes">Changes to this policy</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ol>
+</nav>
+</aside>
+<div class="doc">
 <section class="summary">
 <h2>Summary</h2>
 <ul>
@@ -52,21 +87,6 @@
   <li><strong>If you lose your devices and have no backup, we cannot restore your codes</strong>, because we never have a copy of them.</li>
 </ul>
 </section>
-<nav class="toc" aria-label="Contents"><strong>Contents</strong><ol>
-  <li><a href="#who">Who we are</a></li>
-  <li><a href="#collect">What we collect</a></li>
-  <li><a href="#device">What Passfolio stores on your device</a></li>
-  <li><a href="#icons">Website icons</a></li>
-  <li><a href="#optional">Optional features that move your data</a></li>
-  <li><a href="#apple">What Apple may share with us</a></li>
-  <li><a href="#contact-us">When you contact us</a></li>
-  <li><a href="#children">Children</a></li>
-  <li><a href="#rights">Your rights</a></li>
-  <li><a href="#security">Security</a></li>
-  <li><a href="#changes">Changes to this policy</a></li>
-  <li><a href="#contact">Contact</a></li>
-</ol></nav>
-
 <h2 id="who">1. Who we are</h2>
 <p>Passfolio is developed by <strong>Jemo Limited</strong> (“we”, “us”), a company registered in the Hong Kong Special Administrative Region. You can contact us about anything in this policy at <a href="mailto:hello@jemo.com.hk">hello@jemo.com.hk</a>.</p>
 
@@ -178,32 +198,39 @@
 <h2 id="contact">12. Contact</h2>
 <p>Jemo Limited, Hong Kong SAR<br><a href="mailto:hello@jemo.com.hk">hello@jemo.com.hk</a></p>
 </div>
+</div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="cols">
       <div class="about">
-        <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28">Jemo Limited</a>
+        <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28"><span>Jemo Limited</span></a>
         <p>An independent development lab in Hong Kong, building native apps for Apple platforms.</p>
       </div>
-      <div>
-        <h2>Passfolio</h2>
+      <nav aria-labelledby="foot-apps">
+        <h2 id="foot-apps">Apps</h2>
         <ul>
-          <li><a href="/passfolio/">Overview</a></li>
+          <li><a href="/apps/">All apps</a></li>
+          <li><a href="/passfolio/">Passfolio</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="foot-passfolio">
+        <h2 id="foot-passfolio">Passfolio</h2>
+        <ul>
           <li><a href="/passfolio/support/">Support</a></li>
           <li><a href="/passfolio/privacy/">Privacy Policy</a></li>
           <li><a href="/passfolio/acknowledgements/">Acknowledgements</a></li>
         </ul>
-      </div>
-      <div>
-        <h2>Company</h2>
+      </nav>
+      <nav aria-labelledby="foot-company">
+        <h2 id="foot-company">Company</h2>
         <ul>
           <li><a href="/#about">About</a></li>
           <li><a href="/#contact">Contact</a></li>
           <li><a href="/privacy/">Website Privacy</a></li>
           <li><a href="/terms/">Website Terms</a></li>
         </ul>
-      </div>
+      </nav>
     </div>
     <div class="legal">
       <span>© 2026 Jemo Limited. All rights reserved.</span>
