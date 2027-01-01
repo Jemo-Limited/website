@@ -31,7 +31,7 @@ node _src/check.js /tmp/shots        # prints "no errors" when every page passes
 `../assets/passfolio/` holds real app assets, not mock-ups. Replace them when the app changes:
 
 - `icon.png` is the app icon as Xcode builds it (`Passfolio76x76@2x~ipad.png` in `Passfolio.app`). It is a full square; the stylesheet rounds the corners.
-- `iphone-640.webp` and `iphone-960.webp` are one simulator capture, `iph-main.png`, from the raw App Store captures in the app repository's `docs/marketing/app-store/source/`. The accounts and brands in it are made up.
+- `iphone-*.webp`, `ipad-*.webp` and `watch-416.webp` are simulator captures (`iph-main.png`, `ipad-land.png`, `watch-list.png`) from the raw App Store captures in the app repository's `docs/marketing/app-store/source/`. The accounts and brands in them are made up.
 
 ## Rules for the site
 - No JavaScript and no third-party requests.
