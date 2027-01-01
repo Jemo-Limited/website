@@ -12,7 +12,7 @@
 <div class="doc">
 <div class="contact-card">
   <p><strong>Email us</strong>Tell us your device, its operating system version and the Passfolio version (shown at the bottom of Passfolio’s Settings).</p>
-  <a class="btn btn-primary" href="mailto:hello@jemo.com.hk?subject=Passfolio%20Support">hello@jemo.com.hk</a>
+  <a class="btn btn-primary" href="mailto:passfolio@jemo.com.hk?subject=Passfolio%20Support">passfolio@jemo.com.hk</a>
 </div>
 <p class="callout">Never send us secret keys, QR codes, screenshots of codes, backup files or recovery codes. We will never ask for them.</p>
 
@@ -43,31 +43,48 @@
 </details>
 </div>
 
-<h2 id="new-device">Moving to a new iPhone, iPad or Mac</h2>
+<h2 id="new-device">Moving to a new iPhone or iPad</h2>
 <ul>
   <li><strong>With iCloud Sync on:</strong> sign in with the same Apple Account, make sure iCloud Keychain is on, install Passfolio and turn on iCloud Sync. Your accounts arrive from iCloud.</li>
-  <li><strong>With iCloud Sync off:</strong> export an encrypted backup on the old device, move the file to the new one (AirDrop or Files), then use <em>Settings ▸ Backup &amp; Import ▸ Import from File…</em></li>
+  <li><strong>With iCloud Sync off, and you still have the old device:</strong> open Passfolio on the new device and choose <em>Receive from Another Device</em>; on the old one go to <em>Settings ▸ Backup &amp; Import ▸ Device Transfer</em> and scan the code the new device shows. Keep the two devices near each other. Sending makes a copy; nothing is removed from the old device unless you choose to.</li>
+  <li><strong>With a backup file:</strong> export an encrypted backup on the old device, move the file to the new one (AirDrop or Files), then use <em>Settings ▸ Backup &amp; Import ▸ Import from File…</em></li>
 </ul>
-<p class="callout">With iCloud Sync off, secret keys stay on the device they were added on, and restoring an iPhone or iPad backup onto a new device does not bring them along. Do not rely on a Mac migration to transfer them either. Make a Passfolio backup before you switch.</p>
+<p class="callout">With iCloud Sync off, Passfolio’s accounts are left out of iPhone and iPad backups on purpose, so a new device restored from a backup starts without them. Use Device Transfer or a Passfolio backup file before you give up the old device.</p>
 
 <h2 id="import">Moving from another authenticator</h2>
 <p>Passfolio can import from Google Authenticator, Authy, 2FAS, Aegis, Raivo, OTP Auth, Ente Auth, Proton Authenticator and plain <code>otpauth://</code> links. Use <em>Settings ▸ Backup &amp; Import ▸ Import from File…</em>, or open the export file in Passfolio from Files, Mail or AirDrop. For Google Authenticator, choose Transfer accounts ▸ Export accounts there, then scan the QR codes it shows with Passfolio’s Add button. When the import finishes, Passfolio lists anything it skipped and why.</p>
+<p>Password-protected Proton Authenticator exports and encrypted Ente Auth exports are not supported yet: export without a password, import, then delete the export file.</p>
 <p><strong>Before you delete the old app,</strong> sign in to a few of your accounts with codes from Passfolio to check they work.</p>
 
 <h2 id="codes">Codes are not accepted</h2>
 <ul>
-  <li>Check that your device’s date and time are set automatically (on iPhone and iPad, Settings ▸ General ▸ Date &amp; Time; on Mac, System Settings ▸ General ▸ Date &amp; Time). Time-based codes depend on an accurate clock.</li>
+  <li>Check that your device’s date and time are set automatically (Settings ▸ General ▸ Date &amp; Time). Time-based codes depend on an accurate clock.</li>
   <li>Make sure you are using the code for the right account — several accounts on the same service look alike.</li>
+  <li>A counter-based code works once. Tap the button beside it for the next one.</li>
   <li>If one account never works, remove two-factor authentication from that service using its recovery codes, then set it up again.</li>
 </ul>
 
-<h2 id="mac">Passfolio on Mac</h2>
-<p>On Mac, Passfolio is the iPad app, and it runs on Macs with Apple silicon. App lock uses Touch ID or your Mac password instead of Face ID.</p>
+<h2 id="pro">Passfolio Pro</h2>
+<p>Passfolio Pro is a one-time purchase, not a subscription. It adds widgets, Control Center controls, the Apple Watch app, AutoFill, Shortcuts and Siri actions, and Palette cards. Adding accounts, codes, iCloud Sync, imports, backups and Device Transfer are free.</p>
+<div class="faq">
+<details>
+<summary>How do I restore Pro on another device?</summary>
+<div class="answer"><p>Use <em>Settings ▸ Passfolio Pro ▸ Restore Purchases</em>, signed in with the same Apple Account.</p></div>
+</details>
+<details>
+<summary>How do I get a refund?</summary>
+<div class="answer"><p>Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. After a refund the Pro features turn off; your accounts and codes stay.</p></div>
+</details>
+<details>
+<summary>Codes do not appear above the keyboard.</summary>
+<div class="answer"><p>AutoFill needs iOS 18 or later and Passfolio Pro. Turn Passfolio on in the AutoFill &amp; Passwords section of the Settings app, and check that <em>Settings ▸ AutoFill ▸ Codes in AutoFill</em> is on in Passfolio.</p></div>
+</details>
+</div>
 
-<h2 id="privacy">Privacy</h2>
-<p>Passfolio does not collect your data. Read the <a href="/passfolio/privacy/">Privacy Policy</a>.</p>
+<h2 id="privacy">Privacy and terms</h2>
+<p>Passfolio does not collect your data. Read the <a href="/passfolio/privacy/">Privacy Policy</a> and the <a href="/passfolio/terms/">Terms of Use</a>.</p>
 
 <h2 id="security">Reporting a security issue</h2>
-<p>Email <a href="mailto:hello@jemo.com.hk?subject=Passfolio%20Security">hello@jemo.com.hk</a> with “Security” in the subject. Describe the issue and how to reproduce it, without including anyone’s real secrets.</p>
+<p>Email <a href="mailto:passfolio@jemo.com.hk?subject=Passfolio%20Security">passfolio@jemo.com.hk</a> with “Security” in the subject. Describe the issue and how to reproduce it, without including anyone’s real secrets.</p>
 </div>
 </div>
