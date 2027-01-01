@@ -37,3 +37,7 @@ node _src/check.js /tmp/shots        # prints "no errors" when every page passes
 - No JavaScript and no third-party requests.
 - Keep the Passfolio URLs unchanged: `/passfolio/privacy/` and `/passfolio/support/` are used in App Store Connect.
 - Keep the copy restrained and factual.
+
+## Company logo
+
+The Jemo icon is a white symbol on a black rounded square. `../favicon.svg` is the master; `../favicon.ico`, `../apple-touch-icon.png`, `../assets/favicon-*.png` and `../assets/icon-*.png` are exports of it (the 16 px one uses a slightly larger symbol, and the Apple touch icon is a full square). `../assets/brand/` holds the logo with its wordmark and the bare symbol, in black and in white. It is a different thing from the Passfolio app icon in `../assets/passfolio/`.
