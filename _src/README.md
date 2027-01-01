@@ -26,6 +26,13 @@ node _src/check.js /tmp/shots        # prints "no errors" when every page passes
 
 `check.js` needs Node and Playwright with Chromium. It checks every page at 390 px and 1280 px, in light and dark mode, for horizontal overflow, failed requests and console errors. If you pass a directory, it also saves full-page screenshots there.
 
+## Passfolio images
+
+`../assets/passfolio/` holds real app assets, not mock-ups. Replace them when the app changes:
+
+- `icon.png` is the app icon as Xcode builds it (`Passfolio76x76@2x~ipad.png` in `Passfolio.app`). It is a full square; the stylesheet rounds the corners.
+- `iphone-640.webp` and `iphone-960.webp` are one simulator capture, `iph-main.png`, from the raw App Store captures in the app repository's `docs/marketing/app-store/source/`. The accounts and brands in it are made up.
+
 ## Rules for the site
 - No JavaScript and no third-party requests.
 - Keep the Passfolio URLs unchanged: `/passfolio/privacy/` and `/passfolio/support/` are used in App Store Connect.

@@ -165,9 +165,9 @@ a.link-arrow:hover::after, a:hover .link-arrow::after { transform: translateX(3p
 .status { display: inline-flex; align-items: center; gap: 10px; color: var(--fg); font-size: 15px; font-weight: 500; }
 .status .dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--primary); }
 
-/* Placeholder app tile: a neutral letter tile, not an app icon. */
-.app-tile { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 22.5%; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); color: var(--fg); font: 600 22px/1 var(--font-display); letter-spacing: -0.02em; }
-.app-tile-l { width: 72px; height: 72px; font-size: 32px; background: var(--bg); }
+/* The Passfolio app icon is a full square; the corners are masked here, as iOS does. */
+.app-icon { flex: none; width: 48px; height: 48px; border-radius: 22.5%; box-shadow: 0 0 0 1px var(--line); }
+.app-icon-l { width: 72px; height: 72px; }
 
 /* ---------- Hero ---------- */
 .hero { padding: clamp(56px, 10vw, 136px) 0 var(--section); }
@@ -191,13 +191,10 @@ a.link-arrow:hover::after, a:hover .link-arrow::after { transform: translateX(3p
   .stage { grid-column: 9 / span 4; }
 }
 
-.stage-panel { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; aspect-ratio: 4 / 5; max-height: 520px; width: 100%; padding: 32px; border-radius: var(--r-xl); background: var(--surface); }
-.stage-label { position: absolute; top: 28px; left: 32px; color: var(--fg-muted); font-size: 14px; font-weight: 500; }
-.stage-code { font: 600 clamp(44px, 5vw, 60px)/1 var(--font-display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.stage-meter { width: 120px; height: 4px; border-radius: 2px; background: var(--line-strong); overflow: hidden; }
-.stage-meter span { display: block; width: 68%; height: 100%; border-radius: 2px; background: var(--primary); }
-.stage figcaption { margin-top: 12px; color: var(--fg-muted); font-size: 13px; }
-@media (max-width: 959px) { .stage-panel { aspect-ratio: 16 / 10; } }
+.stage { display: flex; flex-direction: column; align-items: center; }
+.phone { width: 260px; height: auto; border: 7px solid #0B0B0C; border-radius: 46px; background: #0B0B0C; box-shadow: 0 0 0 1px var(--line-strong); }
+.stage figcaption { margin-top: 20px; color: var(--fg-muted); font-size: 13px; }
+@media (min-width: 960px) { .phone { width: 300px; border-width: 8px; border-radius: 53px; } }
 
 /* ---------- Sections ---------- */
 .section { padding: var(--section) 0; }
@@ -266,7 +263,7 @@ a.link-arrow:hover::after, a:hover .link-arrow::after { transform: translateX(3p
 @media (min-width: 720px) {
   .app-row { grid-template-columns: auto 1fr auto; gap: 24px; padding: 28px 0; }
   .app-row-status { grid-column: auto; }
-  .app-row .app-tile { width: 56px; height: 56px; font-size: 26px; }
+  .app-row .app-icon { width: 56px; height: 56px; }
 }
 
 .mail a { display: inline-block; color: var(--fg); font-family: var(--font-display); font-weight: 600; font-size: clamp(28px, 5.6vw, 72px); line-height: 1.1; letter-spacing: -0.04em; text-decoration: underline; text-decoration-thickness: 0.045em; text-underline-offset: 0.14em; text-decoration-color: var(--line-strong); transition: text-decoration-color 150ms, color 150ms; }
