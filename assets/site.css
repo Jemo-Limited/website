@@ -196,6 +196,14 @@ a.link-arrow:hover::after, a:hover .link-arrow::after { transform: translateX(3p
 .stage figcaption { margin-top: 20px; color: var(--fg-muted); font-size: 13px; }
 @media (min-width: 960px) { .phone { width: 300px; border-width: 8px; border-radius: 53px; } }
 
+.devices { display: grid; gap: 48px; justify-items: center; align-items: end; }
+.devices figure { display: flex; flex-direction: column; align-items: center; }
+.devices figcaption { margin-top: 20px; color: var(--fg-muted); font-size: 13px; text-align: center; }
+.tablet, .watch { height: auto; background: #0B0B0C; box-shadow: 0 0 0 1px var(--line-strong); }
+.tablet { width: 100%; border: clamp(6px, 1.1vw, 14px) solid #0B0B0C; border-radius: clamp(14px, 2.4vw, 30px); }
+.watch { width: 200px; border: 11px solid #0B0B0C; border-radius: 50px; }
+@media (min-width: 800px) { .devices { grid-template-columns: minmax(0, 1fr) auto; gap: clamp(32px, 5vw, 72px); } }
+
 /* ---------- Sections ---------- */
 .section { padding: var(--section) 0; }
 .section > .wrap::before { content: ""; display: block; height: 1px; margin-bottom: var(--section); background: var(--line); }
