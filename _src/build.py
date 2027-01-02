@@ -7,6 +7,8 @@ import sys, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(HERE)
 YEAR = "2026"
+# Bump when the company icon changes: browsers and the CDN keep icon files for hours, and a new address makes them fetch again.
+ICON_V = "2"
 
 HEAD = """<!DOCTYPE html>
 <html lang="en">
@@ -22,18 +24,18 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:site_name" content="Jemo Limited">
 <meta property="og:title" content="{ogtitle}">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="https://jemo.com.hk/assets/icon-512.png">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
+<meta property="og:image" content="https://jemo.com.hk/assets/icon-512.png?v={iconv}">
+<link rel="icon" href="/favicon.ico?v={iconv}" sizes="any">
+<link rel="icon" href="/favicon.svg?v={iconv}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v={iconv}">
+<link rel="manifest" href="/site.webmanifest?v={iconv}">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Jemo Limited home"><img src="/favicon.svg" alt="" width="28" height="28"><span>Jemo Limited</span></a>
+    <a class="brand" href="/" aria-label="Jemo Limited home"><img src="/favicon.svg?v={iconv}" alt="" width="28" height="28"><span>Jemo Limited</span></a>
     <nav class="site-nav" aria-label="Main">
 {nav}
     </nav>
@@ -64,7 +66,7 @@ FOOT = """</main>
   <div class="wrap">
     <div class="cols">
       <div class="about">
-        <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28"><span>Jemo Limited</span></a>
+        <a class="brand" href="/"><img src="/favicon.svg?v={iconv}" alt="" width="28" height="28"><span>Jemo Limited</span></a>
         <p>An independent development lab in Hong Kong, building native apps for Apple platforms.</p>
       </div>
       <nav aria-labelledby="foot-apps">
@@ -160,11 +162,11 @@ for out, body, title, desc, sub, canon in PAGES:
         subnav = SUBNAV.format(links=links, crumb_current=cur if sub == "/passfolio/" else "")
     canonical = f'<link rel="canonical" href="https://jemo.com.hk{canon}">\n' if canon else '<meta name="robots" content="noindex">\n'
     ogtitle = title.split(" — ")[0] if out != "index.html" else "Jemo Limited"
-    html = HEAD.format(title=title, desc=desc, nav=nav, canonical=canonical, ogtitle=ogtitle, subnav=subnav)
+    html = HEAD.format(iconv=ICON_V, title=title, desc=desc, nav=nav, canonical=canonical, ogtitle=ogtitle, subnav=subnav)
     page = open(os.path.join(HERE, "pages", body)).read().rstrip() + "\n"
     page = page.replace("<!--toc-->", toc(page))
     html += page
-    html += FOOT.format(year=YEAR)
+    html += FOOT.format(year=YEAR, iconv=ICON_V)
     path = os.path.join(ROOT, out)
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     open(path, "w").write(html)
