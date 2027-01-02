@@ -35,7 +35,7 @@ node _src/check.js /tmp/shots        # prints "no errors" when every page passes
 - `iphone-*.webp`, `ipad-*.webp` and `watch-416.webp` are simulator captures (`iph-main.png`, `ipad-land.png`, `watch-list.png`) from the raw App Store captures in the app repository's `docs/marketing/app-store/source/`. The accounts and brands in them are made up.
 
 ## Rules for the site
-- No JavaScript and no third-party requests in the source. Cloudflare, which delivers the site, adds its Web Analytics script and its email-protection script; the Website Privacy Policy (`pages/site-privacy.html`) says so. Update that page before adding anything else.
+- No third-party requests in the source, and one script: `../assets/glass.js`, which draws the home page's colour blocks as liquid glass (WebGL 2, no library). It reads the shapes from `pages/home.html` and the colours from `site.css`, stands still under Reduce Motion, and leaves the plain blocks in place where it can't run. Cloudflare, which delivers the site, adds its Web Analytics script and its email-protection script; the Website Privacy Policy (`pages/site-privacy.html`) says so. Update that page before adding anything else.
 - Keep the Passfolio URLs unchanged: `/passfolio/privacy/` and `/passfolio/support/` are used in App Store Connect.
 - Keep the copy restrained and factual.
 

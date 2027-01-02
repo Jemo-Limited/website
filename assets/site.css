@@ -6,7 +6,7 @@
    Company pages are set quietly on a 12-column grid with hairline rules;
    product pages use the same grid with larger surfaces.
 
-   System type only. No scripts, no third-party requests.
+   System type only. No third-party requests; the only script is glass.js on the home page.
    Light and dark follow the device.
 
    Type scale   13 · 15 · 17 · 20 · 24 · 32 · 44 · display
@@ -114,11 +114,11 @@ code { font: 0.9em var(--font-mono); background: var(--surface); padding: 0.12em
 /* ---------- Card colours ----------
    A coloured surface works like a Palette card in Passfolio: one hue, a slight fall of light, a hairline edge,
    ink text in light mode and white text in dark mode. Inside one, the blue accent gives way to the text colour. */
-.c-coral { --card-top: var(--coral-top); --card-end: var(--coral-end); --badge: var(--coral-badge); }
-.c-amber { --card-top: var(--amber-top); --card-end: var(--amber-end); --badge: var(--amber-badge); }
-.c-green { --card-top: var(--green-top); --card-end: var(--green-end); --badge: var(--green-badge); }
-.c-sky { --card-top: var(--sky-top); --card-end: var(--sky-end); --badge: var(--sky-badge); }
-.c-violet { --card-top: var(--violet-top); --card-end: var(--violet-end); --badge: var(--violet-badge); }
+.c-coral { --card-top: var(--coral-top); --card-end: var(--coral-end); --badge: var(--coral-badge); --glass: var(--coral-badge); }
+.c-amber { --card-top: var(--amber-top); --card-end: var(--amber-end); --badge: var(--amber-badge); --glass: var(--amber-badge); }
+.c-green { --card-top: var(--green-top); --card-end: var(--green-end); --badge: var(--green-badge); --glass: var(--green-badge); }
+.c-sky { --card-top: var(--sky-top); --card-end: var(--sky-end); --badge: var(--sky-badge); --glass: var(--sky-badge); }
+.c-violet { --card-top: var(--violet-top); --card-end: var(--violet-end); --badge: var(--violet-badge); --glass: var(--violet-badge); }
 .card {
   --fg-muted: var(--on-card-muted);
   --line: color-mix(in srgb, var(--fg) 14%, transparent);
@@ -133,6 +133,8 @@ code { font: 0.9em var(--font-mono); background: var(--surface); padding: 0.12em
 /* Home: an irregular stack of plain colour blocks. Position and size are in % of the square. */
 .stack { position: relative; width: min(84%, 300px); aspect-ratio: 1; margin-top: 48px; }
 .stack .card { position: absolute; left: var(--x); top: var(--y); width: var(--w); height: var(--h); border-radius: clamp(18px, 2.2vw, 28px); transform: rotate(var(--r)); }
+.stack canvas { position: absolute; left: -14%; top: -14%; width: 128%; height: 128%; pointer-events: none; }
+.is-glass .card { visibility: hidden; }
 @media (min-width: 1000px) {
   .hero-home .wrap { position: relative; }
   .stack { position: absolute; right: var(--pad); top: 50%; width: min(29vw, 380px); margin: 0; transform: translateY(-50%); }
