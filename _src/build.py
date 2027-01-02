@@ -9,8 +9,12 @@ ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(HERE)
 YEAR = "2026"
 # Bump when the company icon changes: browsers and the CDN keep icon files for hours, and a new address makes them fetch again.
 ICON_V = "2"
-# The stylesheet address changes with its contents, for the same reason.
-CSS_V = hashlib.sha256(open(os.path.join(os.path.dirname(HERE), "assets", "site.css"), "rb").read()).hexdigest()[:8]
+# The stylesheet and script addresses change with their contents, for the same reason.
+def version(name):
+    return hashlib.sha256(open(os.path.join(os.path.dirname(HERE), "assets", name), "rb").read()).hexdigest()[:8]
+
+
+CSS_V = version("site.css")
 
 HEAD = """<!DOCTYPE html>
 <html lang="en">
@@ -167,6 +171,7 @@ for out, body, title, desc, sub, canon in PAGES:
     html = HEAD.format(iconv=ICON_V, cssv=CSS_V, title=title, desc=desc, nav=nav, canonical=canonical, ogtitle=ogtitle, subnav=subnav)
     page = open(os.path.join(HERE, "pages", body)).read().rstrip() + "\n"
     page = page.replace("<!--toc-->", toc(page))
+    page = page.replace("/assets/glass.js", "/assets/glass.js?v=" + version("glass.js"))
     html += page
     html += FOOT.format(year=YEAR, iconv=ICON_V)
     path = os.path.join(ROOT, out)
