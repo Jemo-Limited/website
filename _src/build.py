@@ -14,7 +14,7 @@ def version(name):
     return hashlib.sha256(open(os.path.join(os.path.dirname(HERE), "assets", name), "rb").read()).hexdigest()[:8]
 
 
-CSS_V = version("site.css")
+CSS_V, JS_V = version("site.css"), version("glass.js")
 
 HEAD = """<!DOCTYPE html>
 <html lang="en">
@@ -73,7 +73,7 @@ FOOT = """</main>
     <div class="cols">
       <div class="about">
         <a class="brand" href="/"><img src="/favicon.svg?v={iconv}" alt="" width="28" height="28"><span>Jemo Limited</span></a>
-        <p>An independent development lab in Hong Kong, building native apps for Apple platforms.</p>
+        <p>An independent development lab in Hong Kong.</p>
       </div>
       <nav aria-labelledby="foot-apps">
         <h2 id="foot-apps">Apps</h2>
@@ -107,6 +107,7 @@ FOOT = """</main>
     </div>
   </div>
 </footer>
+<script defer src="/assets/glass.js?v={jsv}"></script>
 </body>
 </html>
 """
@@ -117,7 +118,7 @@ PAGES = [
     # (output path, body file, <title>, description, Passfolio sub-navigation current path ("" = none current) or None, canonical path or None)
     # Passfolio pages sit under Apps: they get the Apps breadcrumb and Passfolio sub-navigation, and Apps is marked current in the main navigation.
     ("index.html", "home.html", "Jemo Limited — A craftsman in the AI era.",
-     "Jemo Limited is an independent development lab in Hong Kong building native apps for Apple platforms. Our first app is Passfolio, a two-factor authenticator.", None, "/"),
+     "Jemo Limited is an independent development lab in Hong Kong. Our first app is Passfolio, a two-factor authenticator.", None, "/"),
     ("apps/index.html", "apps.html", "Apps — Jemo Limited",
      "Apps made by Jemo Limited. Passfolio, a two-factor authenticator for iPhone, iPad and Apple Watch, is coming soon to the App Store.", None, "/apps/"),
     ("passfolio/index.html", "passfolio.html", "Passfolio — Two-factor codes that stay on your devices",
@@ -137,6 +138,21 @@ PAGES = [
     ("404.html", "404.html", "Page not found — Jemo Limited",
      "This page could not be found.", None, None),
 ]
+
+# Small glass pieces that stand on a section's rule: colour, left, width, height, corner radius (px) and tilt (degrees).
+SHELVES = {
+    1: [("sky", 26, 95, 31, 15, 0), ("coral", 100, 51, 56, 15, 9), ("amber", 138, 44, 44, 22, 0)],
+    2: [("violet", 33, 51, 64, 17, -6), ("sky", 69, 54, 41, 14, 0), ("green", 113, 77, 26, 13, 0)],
+    3: [("amber", 38, 67, 46, 15, 0), ("coral", 90, 41, 41, 20, 0), ("violet", 120, 56, 61, 17, 7)],
+    4: [("green", 28, 49, 49, 24, 0), ("amber", 64, 41, 64, 14, -8), ("sky", 95, 92, 33, 15, 0)],
+}
+
+
+def shelf(n):
+    bits = "".join(f'<span class="card c-{c}" style="left: {x}px; width: {w}px; height: {h}px; border-radius: {k}px; --r: {a}deg"></span>'
+                   for c, x, w, h, k, a in SHELVES[n])
+    return f'<div class="shelf" aria-hidden="true">{bits}</div>'
+
 
 cur = ' aria-current="page"'
 
@@ -171,9 +187,9 @@ for out, body, title, desc, sub, canon in PAGES:
     html = HEAD.format(iconv=ICON_V, cssv=CSS_V, title=title, desc=desc, nav=nav, canonical=canonical, ogtitle=ogtitle, subnav=subnav)
     page = open(os.path.join(HERE, "pages", body)).read().rstrip() + "\n"
     page = page.replace("<!--toc-->", toc(page))
-    page = page.replace("/assets/glass.js", "/assets/glass.js?v=" + version("glass.js"))
+    page = re.sub(r"<!--shelf (\d)-->", lambda m: shelf(int(m[1])), page)
     html += page
-    html += FOOT.format(year=YEAR, iconv=ICON_V)
+    html += FOOT.format(year=YEAR, iconv=ICON_V, jsv=JS_V)
     path = os.path.join(ROOT, out)
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     open(path, "w").write(html)
