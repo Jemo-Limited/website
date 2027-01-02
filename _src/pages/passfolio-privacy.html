@@ -2,8 +2,8 @@
   <div class="wrap">
     <p class="eyebrow"><a href="/passfolio/">Passfolio</a></p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: December 1, 2026</p>
-    <p class="lead">This policy applies to Passfolio for iPhone and iPad, its widgets, and the Passfolio app for Apple Watch (together, “Passfolio” or “the app”), published by Jemo Limited. It also applies when Passfolio is used on a Mac: on Mac, the iPad app runs on Macs with Apple silicon.</p>
+    <p class="meta">Last updated: January 1, 2027</p>
+    <p class="lead">This policy applies to Passfolio for iPhone and iPad, its widgets, Control Center controls and AutoFill extension, and the Passfolio app for Apple Watch (together, “Passfolio” or “the app”), published by Jemo Limited.</p>
   </div>
 </section>
 <div class="wrap doc-grid">
@@ -15,121 +15,154 @@
 <h2>Summary</h2>
 <ul>
   <li><strong>Passfolio has no accounts, no servers and no analytics.</strong> We do not collect, see, store or sell your data.</li>
-  <li><strong>Your secrets stay on your devices.</strong> The secret keys that generate your codes, and your recovery codes, are stored in the Apple Keychain.</li>
-  <li><strong>Syncing is optional and goes through Apple, not us.</strong> If you turn on iCloud Sync, your data travels in your own iCloud account, encrypted. We cannot read it.</li>
-  <li><strong>One thing goes to the internet by default: website icons.</strong> To show a service’s logo, Passfolio may ask Google’s or DuckDuckGo’s public icon service for the icon of a website such as <code>example.com</code>. Only the website’s domain name is sent — never a code, secret, account name or note. <a href="#icons">Details below.</a></li>
-  <li><strong>If you lose your devices and have no backup, we cannot restore your codes</strong>, because we never have a copy of them.</li>
+  <li><strong>Your secrets stay on your devices.</strong> The secret keys that generate your codes, and your recovery codes, are stored in the Apple Keychain on your device.</li>
+  <li><strong>Syncing is optional and goes through Apple, not us.</strong> Passfolio asks once whether to keep your codes in iCloud or on this device only. If you choose iCloud Sync, your data travels in your own iCloud account, encrypted. We cannot read it.</li>
+  <li><strong>Apart from Apple’s own services, Passfolio contacts the internet by default for one thing: website icons, which you can turn off.</strong> To show a service’s logo, Passfolio may ask Google’s or DuckDuckGo’s public icon service for the icon of a website such as <code>github.com</code>. Only the website’s domain name is sent — never a code, secret, account name or note. Details in <a href="#icons">section 4</a>.</li>
+  <li><strong>If you lose your devices and have no backup, we cannot restore your codes</strong>, because we never had them.</li>
 </ul>
 </section>
+
 <h2 id="who">1. Who we are</h2>
-<p>Passfolio is developed by <strong>Jemo Limited</strong> (“we”, “us”), a company registered in the Hong Kong Special Administrative Region. You can contact us about anything in this policy at <a href="mailto:hello@jemo.com.hk">hello@jemo.com.hk</a>.</p>
+<p>Passfolio is developed by <strong>Jemo Limited</strong> (“we”, “us”), a company registered in the Hong Kong Special Administrative Region. You can contact us at <strong><a href="mailto:passfolio@jemo.com.hk">passfolio@jemo.com.hk</a></strong> about anything in this policy.</p>
 
 <h2 id="collect">2. What we collect</h2>
-<p><strong>Nothing.</strong> We do not operate any server that receives data from Passfolio. The app contains no analytics, advertising, tracking or crash-reporting software from us or from third parties, and it does not track you across apps or websites.</p>
-<p>Because we hold no data about you from the app, we have nothing to sell, share, hand over or lose in a breach.</p>
+<p><strong>Nothing.</strong> We do not operate any server that receives data from Passfolio. The app contains no analytics, advertising, tracking or crash-reporting software from us or from third parties, and it does not use your data to track you across apps or websites.</p>
+<p>Because we hold no data about you, we have nothing to sell, share, hand over or lose in a breach.</p>
 
 <h2 id="device">3. What Passfolio stores on your device</h2>
-<p>Passfolio keeps the following <strong>only on your device(s)</strong>:</p>
+<p>Passfolio keeps the following <strong>on your device(s)</strong>. It leaves them only through the optional features in <a href="#features">section 5</a>:</p>
 <div class="table">
 <table>
-<thead><tr><th>Data</th><th>Where</th><th>Notes</th></tr></thead>
+<thead><tr><th>Data</th><th>Where it is stored</th><th>Notes</th></tr></thead>
 <tbody>
-<tr><td>Secret keys of your accounts (the “seed” behind each code)</td><td>Apple Keychain</td><td>Protected by the operating system’s data protection. Never written to the app’s database or settings.</td></tr>
+<tr><td>Secret keys of your accounts (the “seed” behind each code)</td><td>Apple Keychain</td><td>Protected by iOS data protection. Never written to the app’s database or to settings.</td></tr>
 <tr><td>Recovery codes you add</td><td>Apple Keychain</td><td>Shown only after you choose to reveal them.</td></tr>
-<tr><td>Account details: service name, account name, code settings, icon choice, notes, Collections, pinned status, last used time</td><td>App database</td><td>Contains no secrets.</td></tr>
-<tr><td>Accounts you delete</td><td>App database and Keychain</td><td>Kept in <em>Recently Deleted</em> for 30 days so you can restore them, then permanently removed. You can remove them sooner.</td></tr>
-<tr><td>Photos you choose as an account icon</td><td>App database</td><td>Only the image you pick.</td></tr>
-<tr><td>Downloaded website icons</td><td>App cache</td><td>Excluded from device backups.</td></tr>
-<tr><td>Preferences (appearance, lock timeout, sort order and so on)</td><td>App settings</td><td>Contain no secrets.</td></tr>
-<tr><td>Widget data</td><td>A container shared only with Passfolio’s own widgets</td><td>Names and icons of the accounts your widgets show. Widgets work out codes on the device and hide them while the device is locked.</td></tr>
+<tr><td>Account details: service name, account name, digits, period, algorithm, counter, icon choice, notes, Collections, pinned status, last used time</td><td>App database on your device</td><td>Contains no secrets. While iCloud Sync is off, a small copy of each account’s names and code settings is also kept in the Keychain, so the list can be rebuilt if you restore this same device from a backup.</td></tr>
+<tr><td>Accounts you deleted</td><td>App database + Keychain</td><td>Kept in <strong>Recently Deleted</strong> for 30 days so you can restore them, then permanently removed. You can delete them sooner.</td></tr>
+<tr><td>Photos you choose as an account icon</td><td>App database on your device</td><td>Only the image you pick; Passfolio has no access to the rest of your photo library.</td></tr>
+<tr><td>Website icons downloaded for display</td><td>App cache</td><td>Excluded from device backups; re-downloaded if needed.</td></tr>
+<tr><td>App preferences (appearance, lock timeout, sort order, etc.)</td><td>App settings on your device</td><td>Contains no secrets.</td></tr>
+<tr><td>Data for widgets, controls, Shortcuts and AutoFill</td><td>A container shared only between Passfolio and its own extensions</td><td>Service and account names, website domains, icons and code settings; no secret keys. Widgets compute codes on the device and hide them while your device is locked. Tapping a widget opens Passfolio, which copies that code without asking for the app lock; copying this way does not unlock the app.</td></tr>
+<tr><td>Whether Passfolio Pro is unlocked</td><td>The same shared container</td><td>A yes/no answer; no payment details.</td></tr>
 </tbody>
 </table>
 </div>
-<p>Codes are generated on your device from the secret key and the current time (or a counter). Generating a code never needs the internet.</p>
-
-<h3>Permissions</h3>
+<p>Codes are generated on your device from the secret key and the current time (or counter). Generating a code never needs the internet.</p>
+<p><strong>Device backups.</strong> The app database and the shared container are left out of iPhone and iPad backups, and secret keys stored on this device only cannot be moved to another device by a backup. With iCloud Sync off, a new device therefore starts without your accounts.</p>
+<h3>Permissions Passfolio asks for</h3>
 <div class="table">
 <table>
-<thead><tr><th>Permission</th><th>Why</th></tr></thead>
+<thead><tr><th>Permission</th><th>Why</th><th>When</th></tr></thead>
 <tbody>
-<tr><td>Camera</td><td>To scan an account’s QR code, only when you choose Scan. Camera images are processed on the device in real time and are not saved or sent anywhere.</td></tr>
-<tr><td>Photos</td><td>To read a QR code from a screenshot, only when you pick one. Passfolio receives only the image you select.</td></tr>
-<tr><td>Face ID, Touch ID or passcode (on Mac, Touch ID or the Mac password)</td><td>To lock the app (on by default). Biometric data is handled entirely by the operating system; Passfolio only learns whether authentication succeeded.</td></tr>
+<tr><td><strong>Camera</strong></td><td>To scan an account’s QR code, or the code another device shows for a device transfer. Camera images are processed on the device in real time and are not saved or sent anywhere.</td><td>Only when you scan.</td></tr>
+<tr><td><strong>Photos</strong></td><td>To read a QR code from a screenshot you pick. Passfolio receives only the image you select.</td><td>Only when you choose an image.</td></tr>
+<tr><td><strong>Face ID / Touch ID / passcode</strong></td><td>To lock the app, and to confirm it’s you before accounts are exported or transferred or a code is filled. Biometric data is handled entirely by iOS; Passfolio never receives it — it only learns whether authentication succeeded.</td><td>When the app lock is on (on by default), and before an export or transfer.</td></tr>
+<tr><td><strong>Local Network</strong></td><td>To send accounts directly to, or receive them from, your other device.</td><td>Only when you use Device Transfer.</td></tr>
 </tbody>
 </table>
 </div>
-
 <h3>Clipboard</h3>
-<p>When you copy a code, Passfolio copies it to the clipboard <strong>of this device only</strong> (it is kept out of Universal Clipboard) and the copy expires after 60 seconds. An app you paste into can read what you paste.</p>
+<p>When you tap a code, Passfolio copies it to your clipboard <strong>on this device only</strong> (it is marked not to sync to your other devices through Universal Clipboard) and it expires after 60 seconds. Other apps you paste into can read what you paste.</p>
 
 <h2 id="icons">4. Website icons</h2>
-<p>To show a recognisable logo for an account, Passfolio first uses icons built into the app. When a service has no built-in icon, Passfolio may download one from a public icon service:</p>
+<p>This is the only request Passfolio makes on its own to a company other than Apple.</p>
+<p>To show a recognisable logo for an account, Passfolio first uses icons built into the app. It downloads an icon from a public favicon service only for an account that uses the default icon style, and only in these cases:</p>
 <ul>
-  <li><strong>Google</strong> (<code>www.google.com/s2/favicons</code>) — the default; or</li>
-  <li><strong>DuckDuckGo</strong> (<code>icons.duckduckgo.com</code>) — if you choose it for an account.</li>
+  <li>you entered a website for the account’s icon (Account ▸ Edit ▸ Icon); or</li>
+  <li>the service has no built-in icon, and either Passfolio’s built-in list knows the service’s website, or <strong>the service name is itself a web address</strong> (for example an account named <code>portal.example.com</code>).</li>
 </ul>
-<p><strong>What is sent:</strong> only a public website domain (for example <code>example.com</code>), matched from the service name or typed by you. As with any internet request, the service also receives your device’s IP address and basic connection information.</p>
-<p><strong>What is never sent:</strong> codes, secret keys, recovery codes, account names, notes, or anything else from your Passfolio data.</p>
-<p>Because the domain shows which website’s icon was requested, the icon service could learn that someone at your IP address looked up that website’s icon. Google and DuckDuckGo handle these requests under their own privacy policies (<a href="https://policies.google.com/privacy">Google</a>, <a href="https://duckduckgo.com/privacy">DuckDuckGo</a>). Downloaded icons are kept on your device, so each one is requested rarely.</p>
-<p><strong>To avoid these requests</strong> for an account, give it a symbol, text, emoji or photo icon instead.</p>
+<p>This also applies to accounts you import: their icons are looked up the first time they are shown.</p>
+<p>The services are:</p>
+<ul>
+  <li><strong>Google</strong> (<code>www.google.com/s2/favicons</code>) — the default; and</li>
+  <li><strong>DuckDuckGo</strong> (<code>icons.duckduckgo.com</code>) — if you choose it for an account, or as a fallback when Google has no icon.</li>
+</ul>
+<p><strong>What is sent:</strong> only the website domain (for example <code>example.com</code>). Passfolio adds no identifier to the request, and does not keep cookies from these services after it closes. Like any internet request, the provider also receives your device’s IP address and basic connection information.<br> <strong>What is never sent:</strong> codes, secret keys, recovery codes, account names/usernames, notes, or anything identifying your Passfolio data.</p>
+<p>Because the domain tells the provider which website’s icon was requested, it could reveal that someone at your IP address looked up that website’s icon. Google and DuckDuckGo handle these requests under their own privacy policies (<a href="https://policies.google.com/privacy">Google</a>, <a href="https://duckduckgo.com/privacy">DuckDuckGo</a>). Downloaded icons are kept on your device and not requested again; a failed lookup is retried after an hour to a week.</p>
+<p><strong>To turn these requests off:</strong> switch off <strong>Settings ▸ Privacy ▸ Website Icons</strong> (on by default). Passfolio then asks neither service for any icon, including for a website you entered yourself. Icons already downloaded stay on your device and are still shown; other accounts show a built-in icon or initials.</p>
+<p><strong>To avoid them for one account:</strong> choose a symbol, text, emoji or photo icon (Account ▸ Edit ▸ Icon). If a service name is a private or internal web address that you do not want looked up, choose one of those icon styles when you add the account.</p>
 
-<h2 id="optional">5. Optional features that move your data</h2>
-<p>These are <strong>off until you turn them on</strong>. Your data then moves between your own devices or into your own Apple account — never to us.</p>
-
+<h2 id="features">5. Features that move your data</h2>
+<p>None of these moves anything <strong>until you turn it on or start it yourself</strong>. Your data goes to your own devices, to your own Apple account, or to an app or place you choose — never to us.</p>
 <h3>iCloud Sync</h3>
+<p>If you turn on iCloud Sync:</p>
 <ul>
-  <li>Account details sync through Apple CloudKit in your <strong>private</strong> iCloud database, with every field stored as an encrypted field.</li>
+  <li>Account details — including notes, Collections and a photo you chose as an icon — sync through <strong>Apple CloudKit</strong> in your <strong>private</strong> iCloud database, with every field stored as an encrypted CloudKit field.</li>
   <li>Secret keys and recovery codes sync through <strong>iCloud Keychain</strong>, which Apple protects with end-to-end encryption.</li>
-  <li>We have no access to your iCloud account or its contents. See Apple’s <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a> and <a href="https://support.apple.com/102651">iCloud data security overview</a>.</li>
-  <li>Turning iCloud Sync off keeps a full copy on this device and changes nothing in iCloud or on your other devices. To remove accounts from iCloud, delete them while sync is on.</li>
+  <li>We have no access to your iCloud account or its contents. Apple’s handling of iCloud data is described in <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a> and <a href="https://support.apple.com/102651">iCloud security overview</a>. If you enable Apple’s Advanced Data Protection, more iCloud categories are end-to-end encrypted.</li>
+  <li>Turning iCloud Sync off keeps a full copy on this device and does not delete anything from iCloud or from your other devices. To remove Passfolio’s data from iCloud, delete the accounts while sync is on, or manage Passfolio’s data in iOS Settings ▸ [your name] ▸ iCloud ▸ Manage Storage.</li>
 </ul>
-
 <h3>Apple Watch</h3>
+<p>If you turn on Apple Watch in Settings (part of Passfolio Pro):</p>
 <ul>
-  <li>Your iPhone encrypts your accounts to a key that exists only on your paired watch before sending them over Apple’s watch connection.</li>
-  <li>The watch keeps secret keys in its own Keychain; the Passfolio watch app does not use the internet or iCloud.</li>
-  <li>Turning the setting off, or deleting your last account, tells the watch to erase its copy.</li>
+  <li>Your iPhone encrypts your time-based accounts (service and account names, code settings and secret keys — not notes or recovery codes) to a key that exists only on your paired watch (HPKE, Curve25519) before sending them over Apple’s WatchConnectivity.</li>
+  <li>The watch stores secret keys in its own Keychain and has no network, iCloud or analytics access from Passfolio.</li>
+  <li>Turning the setting off, deleting your last account, or no longer having Passfolio Pro tells the watch to erase its copy.</li>
+  <li>The watch shows time-based codes only.</li>
 </ul>
-
-<h3>Encrypted backups</h3>
-<p><em>Settings ▸ Backup &amp; Import ▸ Export Encrypted Backup</em> creates a password-protected <code>.keyring</code> file (AES-GCM, with a key derived from your password using PBKDF2-HMAC-SHA256). Creating one requires your device passcode (on Mac, your password) or biometrics. <strong>The file goes only where you save or send it</strong>, and the service you choose handles it under its own terms. We cannot recover a forgotten backup password.</p>
-
+<h3>Encrypted backups (export)</h3>
+<p>Settings ▸ Backup &amp; Import can create a password-protected <code>.keyring</code> file (AES-GCM, key derived from your password with PBKDF2-HMAC-SHA256). Creating one requires your device passcode or biometrics. <strong>The file goes only where you save it</strong> (Files, AirDrop, email, etc.); whatever service you choose handles it under its own terms. We cannot recover a forgotten backup password.</p>
+<h3>Device Transfer</h3>
+<p>Settings ▸ Backup &amp; Import can send your accounts straight to another iPhone or iPad nearby:</p>
+<ul>
+  <li>The receiving device shows a one-time QR code; the sending device asks for your passcode or biometrics and scans it.</li>
+  <li>Accounts, secret keys, recovery codes, notes and Collections are encrypted to a key that only the receiving device has, and travel directly between the two devices. Nothing goes through iCloud, the internet or us.</li>
+  <li>Sending makes a copy. Your accounts stay on the first device unless you choose to remove them.</li>
+</ul>
+<h3>AutoFill (iOS 18 and later, part of Passfolio Pro)</h3>
+<p>If you turn Passfolio on in iOS Settings ▸ General ▸ AutoFill &amp; Passwords:</p>
+<ul>
+  <li>Passfolio gives iOS a list of your service names, account names and their website domains, so iOS can suggest a code. The list is held on your device by iOS and contains no codes or secret keys.</li>
+  <li>When you pick an account, the current code is handed to iOS, which fills it into <strong>the app or website you are using</strong>. With the app lock on, Passfolio asks for Face ID, Touch ID or your passcode first.</li>
+  <li>Turning off Settings ▸ AutoFill ▸ Codes in AutoFill removes the list.</li>
+</ul>
+<h3>Shortcuts, Siri and Control Center (part of Passfolio Pro)</h3>
+<p>Service and account names are available to Apple’s Shortcuts app and Siri so that you can choose an account. No action ever returns a code or a secret key: actions open Passfolio, which copies the code or shows the account. Control Center shows the service name only.</p>
+<h3>Sharing with another credential app (iOS 26 and later)</h3>
+<p>You can export accounts to, or import them from, another app such as Apple Passwords through Apple’s system transfer:</p>
+<ul>
+  <li><strong>Export</strong> happens only after you confirm what will be sent and pass your passcode or biometrics. The app you choose receives secret keys, service and account names, code settings, pins and Collections, and your notes only if you switch that on. Recovery codes are never sent. From then on, that app’s privacy policy applies to its copy.</li>
+  <li><strong>Import</strong> starts in the other app. Passfolio keeps the verification codes, and any notes and collections that belong to them, and discards passwords, passkeys and everything else.</li>
+</ul>
 <h3>Imports</h3>
-<p>When you import accounts from another authenticator app or file, the file is read and decrypted <strong>on your device</strong>. A copy handed to Passfolio through “Open in” is deleted after reading. Nothing is uploaded.</p>
+<p>When you import from another authenticator (Google Authenticator, Authy, 2FAS, Aegis, Raivo, OTP Auth, Ente, Proton, or <code>otpauth://</code> text), the file is read and decrypted <strong>on your device</strong>. A copy that iOS hands to Passfolio through “Open in” is deleted after reading. Nothing is uploaded.</p>
 
 <h2 id="apple">6. What Apple may share with us</h2>
-<p>Apple provides developers with some information under Apple’s own privacy policy:</p>
+<p>Apple provides developers with some information, under Apple’s own privacy policy, that we do not control:</p>
 <ul>
-  <li><strong>App Store statistics:</strong> aggregated figures such as downloads and, if you agreed to share data with app developers, usage and crash counts.</li>
-  <li><strong>Crash reports:</strong> if you turned on <em>Share With App Developers</em> in Settings ▸ Privacy &amp; Security ▸ Analytics &amp; Improvements (System Settings on Mac), Apple may send us crash logs. Passfolio is designed so that secrets and codes are not part of these logs.</li>
-  <li><strong>TestFlight</strong> (beta testers only): Apple shares the tester’s name, email address and any feedback or screenshots they send.</li>
+  <li><strong>App Store and App Analytics:</strong> aggregated, de-identified statistics (such as download counts and, if you agreed to share them with developers, usage and crash counts).</li>
+  <li><strong>Crash reports:</strong> if you turned on <em>Share with App Developers</em> in iOS Settings ▸ Privacy &amp; Security ▸ Analytics &amp; Improvements, Apple may send us crash logs. Passfolio is designed so that secrets and codes are not part of these logs.</li>
+  <li><strong>Purchases:</strong> Passfolio Pro is bought through Apple, which processes the payment. We receive sales reports from Apple, but no payment details and no name or email. The app asks Apple’s App Store service on your device whether Pro is unlocked.</li>
+  <li><strong>TestFlight</strong> (beta testers only): Apple shares the tester’s name, email, feedback and screenshots they choose to send.</li>
 </ul>
-<p>We use this information only to understand how many people use Passfolio and to fix problems.</p>
+<p>We use this information only to understand how many people use Passfolio and to fix bugs.</p>
 
 <h2 id="contact-us">7. When you contact us</h2>
-<p>If you email us, we receive your email address and whatever you write, and use it only to reply to you. We delete support emails within 12 months after the conversation ends, unless the law requires us to keep them longer.</p>
-<p class="callout">Never send us secret keys, QR codes, backup files or recovery codes. We will never ask for them.</p>
+<p>If you email us, we receive your email address and whatever you write, and use it only to answer you. Please <strong>never send us secret keys, QR codes, backup files or recovery codes</strong> — we will never ask for them. We delete support emails within 12 months after the conversation ends unless we need to keep them to meet a legal obligation.</p>
 
 <h2 id="children">8. Children</h2>
-<p>Passfolio is not directed at children under 13 (or the minimum age in your country) and does not collect personal data from anyone, including children.</p>
+<p>Passfolio is not directed at children under 13 (or the minimum age in your country) and collects no personal data from anyone, including children.</p>
 
 <h2 id="rights">9. Your rights</h2>
-<p>Privacy laws such as Hong Kong’s Personal Data (Privacy) Ordinance, the EU and UK GDPR and the California Consumer Privacy Act give you rights to access, correct, delete or export personal data an organisation holds about you. Because we hold no personal data from the app, you can exercise these rights directly on your devices:</p>
+<p>Data protection laws (for example the GDPR in the UK and EEA, CCPA/CPRA in California, Hong Kong’s PDPO, Taiwan’s PDPA, Japan’s APPI and Korea’s PIPA) give you rights to access, correct, delete or move personal data an organisation holds about you, and to object to its processing. Because we do not hold personal data from the app, you can exercise these rights directly on your devices:</p>
 <ul>
-  <li><strong>Access or export:</strong> Settings ▸ Backup &amp; Import ▸ Export Encrypted Backup.</li>
-  <li><strong>Correct:</strong> edit any account in the app.</li>
-  <li><strong>Delete:</strong> delete accounts and then empty Recently Deleted, or delete the app. Secret keys in the Keychain can remain after the app is deleted, so delete your accounts in Passfolio first. If iCloud Sync is on, delete accounts while sync is on to remove them from iCloud.</li>
+  <li><strong>Access / export:</strong> Settings ▸ Backup &amp; Import ▸ Export.</li>
+  <li><strong>Correction:</strong> edit any account in the app.</li>
+  <li><strong>Deletion:</strong> delete accounts (then empty Recently Deleted), or delete the app. Deleting the app removes its database, but iOS can keep Keychain items (secret keys, recovery codes and the small account copy described in section 3). To remove those too, delete your accounts and empty Recently Deleted before deleting the app. If iCloud Sync is on, delete accounts while sync is on to remove them from iCloud.</li>
 </ul>
-<p>For emails we hold, write to <a href="mailto:hello@jemo.com.hk">hello@jemo.com.hk</a>. For data Apple holds, contact Apple. You can also complain to your local data protection authority.</p>
-<p>We do not sell or share personal information, and we do not use it for advertising or profiling.</p>
+<p>For data Apple holds, contact Apple. For support emails we hold, contact <a href="mailto:passfolio@jemo.com.hk">passfolio@jemo.com.hk</a>. You may also complain to your local data protection authority.</p>
+<p>We do not sell or “share” personal information as defined by California law, and we do not use it for targeted advertising or profiling.</p>
 
 <h2 id="security">10. Security</h2>
-<p>Passfolio relies on Apple’s platform security: the Keychain, data protection, Face ID and Touch ID, and Apple’s encrypted iCloud services. The app can lock itself, hides its contents in the App Switcher on iPhone and iPad, and asks before revealing account QR codes or recovery codes. No system is perfectly secure, so keep a strong device passcode or password and keep your software up to date. To report a security issue, email <a href="mailto:hello@jemo.com.hk">hello@jemo.com.hk</a>.</p>
+<p>Passfolio relies on iOS security: the Keychain, data protection, Face ID/Touch ID, and Apple’s encrypted iCloud services. The app can lock itself, hides its contents in the App Switcher, and asks before revealing account QR codes or recovery codes. No method is perfectly secure; keep your device passcode strong and your iOS up to date. To report a security issue, email <a href="mailto:passfolio@jemo.com.hk">passfolio@jemo.com.hk</a> with “Security” in the subject.</p>
 
-<h2 id="changes">11. Changes to this policy</h2>
-<p>If we change this policy, we will update the date at the top of this page. If a change means Passfolio would start collecting data or sending it somewhere new, we will tell you in the app before it takes effect, and the new feature will be off until you turn it on.</p>
+<h2 id="language">11. Language</h2>
+<p>This policy is published in English only.</p>
 
-<h2 id="contact">12. Contact</h2>
-<p>Jemo Limited, Hong Kong SAR<br><a href="mailto:hello@jemo.com.hk">hello@jemo.com.hk</a></p>
+<h2 id="changes">12. Changes to this policy</h2>
+<p>If we change this policy, we will update the effective date above and publish the new version at <a href="https://jemo.com.hk/passfolio/privacy/">jemo.com.hk/passfolio/privacy/</a>. If a change means Passfolio would start collecting data or sending it somewhere new, we will tell you in the app before it takes effect, and any such feature will be off until you turn it on.</p>
+
+<h2 id="contact">13. Contact</h2>
+<p>Jemo Limited, Hong Kong SAR<br> <a href="mailto:passfolio@jemo.com.hk">passfolio@jemo.com.hk</a></p>
 </div>
 </div>

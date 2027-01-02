@@ -4,7 +4,7 @@
 const { chromium } = require('playwright');
 (async () => {
   const b = await chromium.launch();
-  const pages = ['/', '/apps/', '/passfolio/', '/passfolio/privacy/', '/passfolio/support/', '/passfolio/acknowledgements/', '/privacy/', '/terms/', '/404.html'];
+  const pages = ['/', '/apps/', '/passfolio/', '/passfolio/privacy/', '/passfolio/support/', '/passfolio/terms/', '/passfolio/acknowledgements/', '/privacy/', '/terms/', '/404.html'];
   const errs = [];
   for (const scheme of ['light', 'dark']) for (const w of [390, 1280]) {
     const ctx = await b.newContext({ viewport: { width: w, height: 900 }, colorScheme: scheme });

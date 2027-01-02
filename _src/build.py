@@ -79,6 +79,7 @@ FOOT = """</main>
         <ul>
           <li><a href="/passfolio/support/">Support</a></li>
           <li><a href="/passfolio/privacy/">Privacy Policy</a></li>
+          <li><a href="/passfolio/terms/">Terms of Use</a></li>
           <li><a href="/passfolio/acknowledgements/">Acknowledgements</a></li>
         </ul>
       </nav>
@@ -110,13 +111,15 @@ PAGES = [
     ("index.html", "home.html", "Jemo Limited — A craftsman in the AI era.",
      "Jemo Limited is an independent development lab in Hong Kong building native apps for Apple platforms. Our first app is Passfolio, a two-factor authenticator.", None, "/"),
     ("apps/index.html", "apps.html", "Apps — Jemo Limited",
-     "Apps made by Jemo Limited. Passfolio, a two-factor authenticator for iPhone, iPad, Mac and Apple Watch, is coming soon to the App Store.", None, "/apps/"),
+     "Apps made by Jemo Limited. Passfolio, a two-factor authenticator for iPhone, iPad and Apple Watch, is coming soon to the App Store.", None, "/apps/"),
     ("passfolio/index.html", "passfolio.html", "Passfolio — Two-factor codes that stay on your devices",
-     "Passfolio is a two-factor authenticator for iPhone, iPad, Mac and Apple Watch that keeps one-time codes on your devices. No accounts, no servers, no tracking.", "/passfolio/", "/passfolio/"),
+     "Passfolio is a two-factor authenticator for iPhone, iPad and Apple Watch that keeps one-time codes on your devices. No accounts, no servers, no tracking.", "/passfolio/", "/passfolio/"),
     ("passfolio/privacy/index.html", "passfolio-privacy.html", "Passfolio Privacy Policy — Jemo Limited",
-     "How Passfolio, the two-factor authenticator for iPhone, iPad, Mac and Apple Watch, handles your data.", "/passfolio/privacy/", "/passfolio/privacy/"),
+     "How Passfolio, the two-factor authenticator for iPhone, iPad and Apple Watch, handles your data.", "/passfolio/privacy/", "/passfolio/privacy/"),
     ("passfolio/support/index.html", "passfolio-support.html", "Passfolio Support — Jemo Limited",
-     "Help with Passfolio, the two-factor authenticator for iPhone, iPad, Mac and Apple Watch.", "/passfolio/support/", "/passfolio/support/"),
+     "Help with Passfolio, the two-factor authenticator for iPhone, iPad and Apple Watch.", "/passfolio/support/", "/passfolio/support/"),
+    ("passfolio/terms/index.html", "passfolio-terms.html", "Passfolio Terms of Use — Jemo Limited",
+     "The terms that apply to Passfolio, the two-factor authenticator for iPhone, iPad and Apple Watch.", "", "/passfolio/terms/"),
     ("passfolio/acknowledgements/index.html", "passfolio-ack.html", "Passfolio Acknowledgements — Jemo Limited",
      "Open-source software used in Passfolio and its licences.", "", "/passfolio/acknowledgements/"),
     ("privacy/index.html", "site-privacy.html", "Website Privacy Policy — Jemo Limited",
