@@ -100,6 +100,7 @@ body {
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
 ul, ol { padding: 0; }
 img, svg { display: block; max-width: 100%; }
+picture { display: contents; }
 a { color: var(--primary); text-decoration: none; }
 a:hover { color: var(--primary-hover); }
 :focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 6px; }
@@ -137,7 +138,7 @@ code { font: 0.9em var(--font-mono); background: var(--surface); padding: 0.12em
 .is-glass .card { visibility: hidden; }
 @media (min-width: 1000px) {
   .hero-home .wrap { position: relative; }
-  .stack { position: absolute; right: var(--pad); top: 50%; width: min(29vw, 380px); margin: 0; transform: translateY(-50%); }
+  .stack { position: absolute; right: var(--pad); top: 50%; width: min(29vw, 340px); margin: 0; transform: translateY(-50%); }
 }
 
 /* ---------- Header ---------- */
@@ -241,7 +242,7 @@ a.link-arrow:hover::after, a:hover .link-arrow::after { transform: translateX(3p
 
 .stage { display: flex; flex-direction: column; align-items: center; padding: 40px 24px 24px; border-radius: var(--r-xl); }
 .phone { width: 260px; height: auto; border: 7px solid #0B0B0C; border-radius: 46px; background: #0B0B0C; box-shadow: 0 0 0 1px var(--line-strong); }
-.stage figcaption { margin-top: 20px; color: var(--fg-muted); font-size: 13px; }
+.stage figcaption { margin-top: 20px; text-align: center; color: var(--fg-muted); font-size: 13px; }
 @media (min-width: 960px) { .phone { width: 300px; border-width: 8px; border-radius: 53px; } }
 
 .devices { display: grid; gap: 48px; justify-items: center; align-items: end; }

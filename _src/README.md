@@ -32,7 +32,7 @@ node _src/check.js /tmp/shots        # prints "no errors" when every page passes
 `../assets/passfolio/` holds real app assets, not mock-ups. Replace them when the app changes:
 
 - `icon.png` is the app icon as Xcode builds it (`Passfolio76x76@2x~ipad.png` in `Passfolio.app`). It is a full square; the stylesheet rounds the corners.
-- `iphone-*.webp`, `ipad-*.webp` and `watch-416.webp` are simulator captures (`iph-main.png`, `ipad-land.png`, `watch-list.png`) from the raw App Store captures in the app repository's `docs/marketing/app-store/source/`. The accounts and brands in them are made up.
+- `iphone-palette-*.webp` and `ipad-palette-*.webp` are simulator captures of the Palette cards in Light and Dark; the page shows the one that matches the visitor's appearance. Palette is part of Passfolio Pro, so the caption says so. `watch-416.webp` is a capture of the watch app, which has one card style. How to retake them is in the app repository's `docs/marketing/app-store/README.md`. The accounts and brands in them are made up.
 
 ## Rules for the site
 - No third-party requests in the source, and one script: `../assets/glass.js`, which draws the home page's colour blocks as liquid glass (WebGL 2, no library). It reads the shapes from `pages/home.html` and the colours from `site.css`, stands still under Reduce Motion, and leaves the plain blocks in place where it can't run. Cloudflare, which delivers the site, adds its Web Analytics script and its email-protection script; the Website Privacy Policy (`pages/site-privacy.html`) says so. Update that page before adding anything else.
