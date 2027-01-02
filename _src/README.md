@@ -6,8 +6,9 @@ The HTML pages in this repository are generated. Edit the files here, then rebui
 |---|---|
 | `build.py` | Shared `<head>`, header, footer, navigation, the Passfolio bar, the "On this page" list, and the `PAGES` list (output path, body file, title, description) |
 | `pages/*.html` | The body of each page |
+| `palette.py` | Prints the card colours in `site.css`, from the same formula as the Palette cards in the Passfolio app |
 | `check.js` | Layout check (Playwright) |
-| `../assets/site.css` | The shared stylesheet. It isn't generated; edit it in place. |
+| `../assets/site.css` | The shared stylesheet. It isn't generated; edit it in place, then rebuild: the pages link it with a version taken from its contents. |
 
 ## Rebuild
 

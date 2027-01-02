@@ -2,13 +2,15 @@
 """Writes the static pages of jemo.com.hk with a shared header and footer.
 Run from anywhere: python3 _src/build.py  (writes into the repo root).
 Page bodies live in _src/pages/*.html; see _src/README.md."""
-import sys, os, re
+import sys, os, re, hashlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(HERE)
 YEAR = "2026"
 # Bump when the company icon changes: browsers and the CDN keep icon files for hours, and a new address makes them fetch again.
 ICON_V = "2"
+# The stylesheet address changes with its contents, for the same reason.
+CSS_V = hashlib.sha256(open(os.path.join(os.path.dirname(HERE), "assets", "site.css"), "rb").read()).hexdigest()[:8]
 
 HEAD = """<!DOCTYPE html>
 <html lang="en">
@@ -29,7 +31,7 @@ HEAD = """<!DOCTYPE html>
 <link rel="icon" href="/favicon.svg?v={iconv}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v={iconv}">
 <link rel="manifest" href="/site.webmanifest?v={iconv}">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v={cssv}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -162,7 +164,7 @@ for out, body, title, desc, sub, canon in PAGES:
         subnav = SUBNAV.format(links=links, crumb_current=cur if sub == "/passfolio/" else "")
     canonical = f'<link rel="canonical" href="https://jemo.com.hk{canon}">\n' if canon else '<meta name="robots" content="noindex">\n'
     ogtitle = title.split(" — ")[0] if out != "index.html" else "Jemo Limited"
-    html = HEAD.format(iconv=ICON_V, title=title, desc=desc, nav=nav, canonical=canonical, ogtitle=ogtitle, subnav=subnav)
+    html = HEAD.format(iconv=ICON_V, cssv=CSS_V, title=title, desc=desc, nav=nav, canonical=canonical, ogtitle=ogtitle, subnav=subnav)
     page = open(os.path.join(HERE, "pages", body)).read().rstrip() + "\n"
     page = page.replace("<!--toc-->", toc(page))
     html += page
